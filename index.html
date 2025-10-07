@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Carrot Pie Party — Learn LCM!</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🥕 Carrot Pie Party — Learn LCM!</h1>
+    <p class="subtitle">Lina chops pies in <strong id="linaStepLabel">3</strong> slices. Max chops pies in <strong id="maxStepLabel">4</strong> slices.<br>
+      Click <strong>Play</strong> to add a pie for each bunny. When both have the same total number of slices, they can share — that's the <strong>LCM</strong>!</p>
+  </header>
+
+  <main>
+    <section class="bunny-row">
+      <div class="bunny-card">
+        <div class="bunny-name">Lina 🐰</div>
+        <div class="pie-area" id="linaArea"></div>
+        <div class="counter">Total slices: <span id="linaTotal">0</span></div>
+      </div>
+
+      <div class="bunny-card">
+        <div class="bunny-name">Max 🐇</div>
+        <div class="pie-area" id="maxArea"></div>
+        <div class="counter">Total slices: <span id="maxTotal">0</span></div>
+      </div>
+    </section>
+
+    <section class="controls">
+      <label>Choose steps: Lina <input id="linaStep" type="number" min="2" max="8" value="3"/> &nbsp; Max <input id="maxStep" type="number" min="2" max="8" value="4"/></label>
+      <div class="buttons">
+        <button id="playBtn">Play ➕</button>
+        <button id="hintBtn">Show Hint 💡</button>
+        <button id="resetBtn">Reset 🔁</button>
+      </div>
+    </section>
+
+    <section id="narration" class="narration">
+      <div id="narrText">Press Play to add one pie for each bunny. Watch the slices grow!</div>
+    </section>
+  </main>
+
+  <!-- confetti container -->
+  <div id="confetti"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
